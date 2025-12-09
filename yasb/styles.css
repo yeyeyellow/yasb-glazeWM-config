@@ -1,0 +1,526 @@
+/* =========================================
+   配色方案: Red Moon Samurai
+   Accent: #ff3c5e (绯红)
+   Bg:     #14161b (墨色)
+   Text:   #dee1e6 (云雾白)
+   ========================================= */
+
+* {
+  font-size: 12px;
+  /* 将原来的淡蓝白改为更冷的灰白，匹配云雾 */
+  color: #dee1e6;
+  font-weight: 500;
+  font-family: "JetBrainsMono NFP";
+  margin: 0;
+  padding: 0;
+}
+
+.yasb-bar {
+  padding: 0 8px;
+  margin: 0;
+  /* 背景改为深沉的墨色，匹配岩石 */
+  background-color: #14161b;
+  /* 稍微加深边框阴影效果（可选） */
+  border: 1px solid #2b2f3a;
+  border-radius: 16px;
+}
+
+.widget {
+  padding: 0 10px;
+  margin: 0;
+}
+
+.widget .label {
+  padding: 2px 2px 1px 2px;
+}
+
+.widget .label.alt {
+  padding: 1px 8px 1px 8px;
+}
+
+.clock-widget .label {
+  padding-left: 8px;
+}
+
+.glazewm-workspaces {
+  margin: 0;
+}
+
+.glazewm-workspaces .ws-btn {
+  font-size: 18px;
+  background-color: transparent;
+  border: none;
+  padding: 0 2px 0 2px;
+  margin: 0;
+  color: #545866; /* 未激活状态改为暗灰色 */
+}
+
+/* 激活且有窗口：使用壁纸中最亮的绯红色 */
+.glazewm-workspaces .ws-btn.active_populated {
+  color: #ff3c5e;
+  text-shadow: 0 0 5px rgba(255, 60, 94, 0.6); /* 增加一点发光感 */
+}
+
+/* 激活但空：同上 */
+.glazewm-workspaces .ws-btn.active_empty {
+  color: #ff3c5e;
+}
+
+/* 有窗口但未激活：使用浅粉色或浅灰色 */
+.glazewm-workspaces .ws-btn.populated {
+  color: #ff9eb3;
+}
+
+.glazewm-workspaces .ws-btn.empty {
+  color: #545866;
+}
+
+.glazewm-workspaces .ws-btn:hover,
+.glazewm-workspaces .ws-btn.populated:hover,
+.glazewm-workspaces .ws-btn.empty:hover {
+  color: #ff3c5e;
+}
+
+.glazewm-tiling-direction {
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+.glazewm-tiling-direction .btn {
+  font-size: 18px;
+  width: 14px;
+  padding: 0 4px 0 4px;
+  color: #dee1e6;
+  border: none;
+}
+
+.glazewm-tiling-direction .btn:hover {
+  background-color: #353945;
+}
+
+/* POWER MENU WIDGET */
+.uptime {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: rgba(222, 225, 230, 0.7);
+  font-weight: 600;
+  font-family: "JetBrainsMono NFP";
+}
+
+.power-menu-widget .label {
+  /* 电源图标颜色改为红色 */
+  color: #ff3c5e;
+  font-size: 16px;
+}
+
+.power-menu-popup .button {
+  padding: 0;
+  width: 160px;
+  height: 240px;
+  border-radius: 4px;
+  /* 弹窗背景加深 */
+  background-color: rgba(20, 22, 27, 0.9);
+  font-family: "JetBrainsMono NFP";
+  color: white;
+  border: 4px solid rgba(255, 255, 255, 0);
+}
+
+.power-menu-popup .button.hover {
+  background-color: rgb(40, 44, 55);
+  border: 4px solid #ff3c5e; /* 悬停时边框变红 */
+}
+
+.power-menu-popup .button .label {
+  margin-bottom: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.8);
+  font-family: "JetBrainsMono NFP";
+}
+
+.power-menu-popup .button .icon {
+  font-size: 64px;
+  padding-top: 54px;
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.power-menu-popup .button.cancel {
+  height: 20px !important;
+  width: 100%;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.power-menu-popup .button.cancel .icon {
+  font-size: 24px !important;
+  padding-top: 0px !important;
+  /* 取消按钮也是红色系 */
+  color: rgba(255, 60, 94, 0.55);
+}
+
+.power-menu-popup .button.cancel .label {
+  margin-bottom: 0px !important;
+  color: rgba(255, 60, 94, 0.95);
+}
+
+/* ICONS */
+.icon {
+  font-size: 16px;
+}
+
+.volume-widget .icon {
+  /* 音量图标改为红色 */
+  color: #ff3c5e;
+  margin: 1px 2px 0 0;
+}
+
+.start-menu .icon {
+  font-size: 18px;
+  color: #ff3c5e;
+}
+
+.clock-widget .icon {
+  /* 时钟图标改为稍浅的粉色或白色 */
+  color: #ff85a1;
+  font-size: 14px;
+}
+
+/* WEATHER WIDGET */
+.weather-card {
+  background-color: rgba(20, 22, 27, 0.8);
+}
+
+.weather-card-today {
+  border: 1px solid #2b2f3a;
+  border-radius: 8px;
+  background-color: rgba(20, 22, 27, 0.5);
+}
+
+.weather-card-today .label {
+  font-size: 12px;
+}
+
+.weather-card-today .label.location {
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.weather-card-today .label.alert {
+  font-size: 12px;
+  font-weight: 700;
+  /* 警报改为红色背景 */
+  background-color: rgba(255, 60, 94, 0.1);
+  border: 1px solid rgba(255, 60, 94, 0.2);
+  color: #ff9eb3;
+  border-radius: 6px;
+  padding: 5px 0;
+}
+
+.weather-card-day {
+  border: 1px solid #353945;
+  border-radius: 8px;
+  background-color: rgba(20, 22, 27, 0.5);
+}
+
+.weather-card-day.active {
+  background-color: rgba(53, 57, 69, 0.6);
+  border: 1px solid #ff3c5e; /* 选中日期红框 */
+}
+
+.weather-card-day:hover {
+  background-color: rgba(53, 57, 69, 0.6);
+}
+
+.weather-card-day .label {
+  font-size: 12px;
+}
+
+.weather-card .hourly-container {
+  border: 1px solid #2b2f3a;
+  background-color: #1a1c23;
+  border-radius: 8px;
+  min-height: 150px;
+}
+
+.weather-card .hourly-data {
+  /* 曲线颜色改为亮红色/黄色 */
+  background-color: #ff3c5e;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.media-widget {
+  padding: 0;
+  margin: 0;
+}
+
+.media-widget .label {
+  color: #dee1e6;
+  padding: 0px;
+  padding-right: 4px;
+}
+
+.media-menu {
+  min-width: 420px;
+  max-width: 420px;
+  background-color: rgba(20, 22, 27, 0.9);
+  border: 1px solid #2b2f3a;
+}
+
+.media-menu .title,
+.media-menu .artist,
+.media-menu .source {
+  font-size: 14px;
+  font-weight: 600;
+  margin-left: 10px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.media-menu .artist {
+  font-size: 13px;
+  color: #8b90a0;
+  margin-top: 0px;
+  margin-bottom: 8px;
+}
+
+.media-menu .source {
+  font-size: 11px;
+  color: #fff;
+  font-weight: normal;
+  border-radius: 3px;
+  background-color: #353945;
+  padding: 2px 4px;
+}
+
+/* 媒体来源保持原色或统一暗色，这里保持原色以便识别 */
+.media-menu .source.firefox {
+  background-color: #ff583b;
+}
+.media-menu .source.spotify {
+  background-color: #199143;
+}
+.media-menu .source.edge {
+  background-color: #0078d4;
+}
+.media-menu .source.windows-media {
+  background-color: #0078d4;
+}
+
+.media-menu .btn {
+  font-family: "Segoe Fluent Icons";
+  font-size: 14px;
+  font-weight: 400;
+  margin: 10px 2px 0px 2px;
+  min-width: 40px;
+  max-width: 40px;
+  min-height: 40px;
+  max-height: 40px;
+  border-radius: 20px;
+}
+
+.media-menu .btn.prev {
+  margin-left: 10px;
+}
+
+.media-menu .btn:hover {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.media-menu .btn.play {
+  background-color: rgba(255, 60, 94, 0.2); /* 播放按钮微红背景 */
+  color: #ff3c5e;
+  font-size: 20px;
+}
+
+.media-menu .btn.disabled:hover,
+.media-menu .btn.disabled {
+  color: #4e525c;
+  background-color: rgba(0, 0, 0, 0);
+}
+
+.media-menu .playback-time {
+  font-size: 13px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #8b90a0;
+  margin-top: 20px;
+  min-width: 100px;
+}
+
+.media-menu .progress-slider {
+  height: 10px;
+  margin: 5px 4px;
+  border-radius: 3px;
+}
+
+.media-menu .progress-slider::groove {
+  background: transparent;
+  height: 2px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.media-menu .progress-slider::groove:hover {
+  background: transparent;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.media-menu .progress-slider::sub-page {
+  background: #ff3c5e; /* 进度条改为红色 */
+  border-radius: 3px;
+  height: 4px;
+}
+
+/* Hide media widget buttons */
+.media-widget .btn {
+  padding: 0;
+  margin: 0 -6px;
+  padding-left: 4px;
+}
+
+.pomodoro-widget {
+  padding: 0 0 0 0;
+}
+
+.pomodoro-widget .icon {
+  font-size: 12px;
+  padding-right: 4px;
+}
+
+.pomodoro-widget .label.paused,
+.pomodoro-widget .icon.paused {
+  color: #8b90a0;
+}
+
+.pomodoro-widget .label.work,
+.pomodoro-widget .icon.work {
+  color: #ff3c5e; /* 工作状态红 */
+}
+
+.pomodoro-widget .label.break,
+.pomodoro-widget .icon.break {
+  color: #dee1e6; /* 休息状态白 */
+}
+
+/* Pomodoro menu styling */
+.pomodoro-menu {
+  background-color: rgba(20, 22, 27, 0.9);
+  border-radius: 8px;
+  border: 1px solid #2b2f3a;
+}
+
+.pomodoro-menu .header {
+  font-size: 16px;
+  font-weight: 600;
+  max-height: 0px;
+  color: #ffffff;
+}
+
+.pomodoro-menu .status {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ff3c5e;
+}
+
+.pomodoro-menu .session {
+  font-size: 12px;
+  color: #8b90a0;
+}
+
+.pomodoro-menu .button {
+  background-color: #353945;
+  color: #dee1e6;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+
+.pomodoro-menu .button.start {
+  background-color: #ff3c5e; /* 开始按钮红色 */
+  color: #14161b;
+}
+
+.pomodoro-menu .button.reset {
+  background-color: #353945;
+}
+
+.pomodoro-menu .button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.pomodoro-menu .button.pause {
+  background-color: #dee1e6;
+  color: #14161b;
+}
+
+.pomodoro-menu .button:pressed {
+  background-color: #23262d;
+}
+
+.calendar {
+  background-color: rgba(20, 22, 27, 0.9);
+  border: 1px solid #2b2f3a;
+}
+
+.calendar .calendar-table,
+.calendar .calendar-table::item {
+  background-color: rgba(17, 17, 27, 0);
+  color: #8b90a0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+}
+
+.calendar .calendar-table::item:selected {
+  color: rgb(255, 255, 255);
+  background-color: #ff3c5e; /* 选中日期红色背景 */
+  border-radius: 10px;
+}
+
+.calendar .day-label {
+  margin-top: 20px;
+}
+
+.calendar .day-label,
+.calendar .month-label,
+.calendar .date-label,
+.calendar .week-label,
+.calendar .holiday-label {
+  font-family: "Segoe UI";
+  font-size: 16px;
+  color: #fff;
+  font-weight: 700;
+  min-width: 180px;
+  max-width: 180px;
+}
+
+.calendar .week-label,
+.calendar .holiday-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #8b90a0;
+}
+
+.calendar .holiday-label {
+  color: #ff3c5e;
+  font-weight: 700;
+}
+
+.calendar .month-label {
+  font-weight: normal;
+}
+
+.calendar .date-label {
+  font-size: 88px;
+  font-weight: 900;
+  color: rgb(255, 255, 255);
+  margin-top: -20px;
+  /* 增加一点红色的阴影，让日期更有质感 */
+  text-shadow: 4px 4px 0px #ff3c5e;
+}
